@@ -126,5 +126,3 @@ The board features **9 RFID readers** that detect puck placements. Based on the 
 
 ---
 
-## 📁 Repository Structure
-
